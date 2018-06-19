@@ -1,0 +1,14 @@
+The function doJV is included as an example procedure to illustrate how to automate transient measurements by breaking them into individual parts and using appropriate initial conditions for each solution. To run the function at the command line type:
+
+....
+[JV dk f, JV dk r, JV 1S f, JV 1S r] = doJV(sol ini, JVscan_rate, mui, Vstart, Vend)
+....
+
+`sol_ini`, `JVscan_rate`, and `mui` are user defined arguments that the user must define
+e.g.
+
+....
+[JV dk f, JV dk r, JV 1S f, JV 1S r] = doJV(sol i eq SR, 1, 1e-10, 0, 1.3)
+....
+
+would produce the same set of results as in the introductory exercise. Note here that the solution with surface recombination is used as the input argument. Using `sol_i_eq` would yield a J-V without hysteresis.
