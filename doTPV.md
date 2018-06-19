@@ -1,0 +1,1 @@
+https://github.com/barnesgroupICL/Driftfusion/blob/master/doTPV.m[doTPV] uses the mirrored cell open circuit equilibrium solution to perform a transient photovoltage (TPV) measurement on the simulated device. This example shows how different steps can be separated out. In particular the cell is first illuminated, after which the ion mobility is switched on.
