@@ -14,11 +14,11 @@ Contents
 
 . link:https://github.com/barnesgroupICL/Driftfusion/blob/master/Driftfusion%20v1.1%20release%20notes.pdf[Theory]
 . link:Procedures[Procedures and functions]
-. link:QuickStartGuide[Quick Start Guide]
+. link:++Quick Start Guide++[Quick Start Guide]
 . Example Procedures
   .. link:doJV[doJV]
   .. link:doTPV[doTPV]
-. link:Common Problems[Common Problems]
+. link:CommonProblems[Common Problems]
 . link:KnownIssues[Known Issues]
 . link:ComingSoon[Coming Soon]
 
