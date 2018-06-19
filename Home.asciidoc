@@ -18,7 +18,7 @@ Contents
 . Example Procedures
   .. link:doJV[doJV]
   .. link:doTPV[doTPV]
-. link:CommonProblems[Common Problems]
+. link:Common Problems[Common Problems]
 . link:KnownIssues[Known Issues]
 . link:ComingSoon[Coming Soon]
 
