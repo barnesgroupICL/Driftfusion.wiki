@@ -1,4 +1,4 @@
-The function doJV is included as an example procedure to illustrate how to automate transient measurements by breaking them into individual parts and using appropriate initial conditions for each solution. To run the function at the command line type:
+The function https://github.com/barnesgroupICL/Driftfusion/blob/master/doJV.m[doJV] is included as an example procedure to illustrate how to automate transient measurements by breaking them into individual parts and using appropriate initial conditions for each solution. To run the function at the command line type:
 
 ....
 [JV dk f, JV dk r, JV 1S f, JV 1S r] = doJV(sol ini, JVscan_rate, mui, Vstart, Vend)
