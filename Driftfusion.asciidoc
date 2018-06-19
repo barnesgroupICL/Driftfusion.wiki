@@ -1,0 +1,35 @@
+DrIFtFUSION
+===========
+Dr. Philip Calado <p.calado13@imperial.ac.uk>
+v1.1, 2018-06-19
+
+*An open source drift diffusion code based in MATLAB for simulating solar cells*
+
+_Dr. Philip Calado <p.calado13@imperial.ac.uk>, Dept. of Physics, Imperial College London_
+
+DrIFtFUSION is a versatile _p-i-n_ solar cell simulation package. The code uses MATLAB's built-in Partial Differential Equation solver for Parabolic and Elliptic equations (https://www.mathworks.com/help/matlab/ref/pdepe.html[PDEPE]) to solve the continuity and Poisson's equations for electron density _n_, hole density _p_, a positively charged mobile ionic charge density _a_, and the electrostatic potential _V_ as a function of position _x_ and time _t_. While the methodology used by the solver for discretising the equations goes beyond the scope of this work, full details can found in Skeel and Berlizns 1990.
+
+Contents
+--------
+
+. link:Theory[Theory]
+. link:Procedures[Procedures and functions]
+. link:QuickStartGuide[Quick Start Guide]
+. Example Procedures
+  .. link:doJV[doJV]
+  .. link:doTPV[doTPV]
+. link:CommonProblems[Common Problems]
+. link:KnownIssues[Known Issues]
+. link:ComingSoon[Coming Soon]
+
+Citing this code
+----------------
+
+Please cite the following reference when publishing work that results from this code:
+
+Philip Calado, Andrew M Telford, Daniel Bryant, Xiaoe Li, Jenny Nelson, Brian C. O’Regan, and Piers R.F. Barnes. Evidence for ion migration in hybrid perovskite solar cells with minimal hysteresis. _Nature Communications_, 7, *2016*.
+
+References
+----------
+
+. Robert D. Skeel and Martin Berzins. A Method for the Spatial Discretization of Parabolic Equations in One Space Variable. SIAM Journal on Scientific and Statistical Computing, 11(1):1–32, 1990. ISSN 0196-5204. doi: 10.1137/0911001. URL http://epubs.siam.org/doi/abs/10.1137/0911001.
