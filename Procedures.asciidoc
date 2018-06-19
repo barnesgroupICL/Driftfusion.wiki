@@ -1,0 +1,12 @@
+There are a number of procedures in the DrIFtFUSION package - here is a brief overview of what they do:
+
+. _pinParams_: Here, the user defines the parameters for the simulation e.g. layer thickness, mobilities etc. The output is a parameters structure.
+. _pindrift_: This is the core procedure which calls the MATLAB PDEPE. The continuity, transport equations, boundary conditions, and initial conditions can all be accessed and modified here.
+. _pinAna_: Takes the solution from pindrift, or a user input solution, and outputs calculated values for V OC , currents etc.
+. _meshgen_x_ : Generates the position mesh
+. _meshgen_t_: Generates the time mesh
+. _symmetricise_: Generates a mirrored cell solution for open circuit. conditions used the equilibrium solution from closed circuit boundary conditions (BCs)
+. _mobsetfun_: A function for quickly switching on and off mobilities
+. _equilibrate_: Runs the solver multiple times from analytical solutions to generate open and closed equilibrium solutions.
+. _doJV_: Uses the closed circuit equilibrium solutions to run current voltage scans
+. _doTPV_: Uses the open circuit equilibrium solutions to perform a transient photovoltage measurement
