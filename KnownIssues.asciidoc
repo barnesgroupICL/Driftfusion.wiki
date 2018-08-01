@@ -9,3 +9,8 @@ Fast JV scans
 -------------
 
 Very fast JV scans with mobile ions currently cause numerical problems.
+
+Non-zero V~OC~ in symmetric solutions at dark
+---------------------------------------------
+
+When stabilizing a symmetric solution in dark one would expect zero V~OC~, but there can be a residue of a few millivolts.
