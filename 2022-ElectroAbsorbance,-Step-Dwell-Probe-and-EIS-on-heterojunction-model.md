@@ -25,7 +25,7 @@ In MATLAB, initialize this location (which means adding all the subfolders to th
 Set the name of the output directory and the prefix you'll use for saving graphics:
 
 ```
-Path = '20220111-test/test';
+>> Path = '20220111-test/test';
 ```
 
 Set the input file to use, containing the characteristics of the device to simulate:
@@ -137,7 +137,7 @@ Plot the capacitance using a custom line style for each illumination condition u
 Export the data points to a text file for plotting using other software:
 
 ```
->>EA_script_exporter(Path, EA_sc_800mV)
+>> EA_script_exporter(Path, EA_sc_800mV)
 ```
 
 To save the workspace to a file:
