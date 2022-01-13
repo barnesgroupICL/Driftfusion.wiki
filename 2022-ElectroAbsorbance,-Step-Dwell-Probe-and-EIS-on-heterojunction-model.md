@@ -64,9 +64,9 @@ Generate a cell with solutions at various illuminations at short circuit with `g
 Run the Step-Dwell-Probe (SDP) simulation:
 
 ```
->> sdpsol_dark = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 0, 2, 5.12, 1e-6, false, false);
->> sdpsol_0p1sun = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 0.1, 2, 5.12, 1e-6, false, false);
->> sdpsol_1sun = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 1, 2, 5.12, 1e-6, false, false);
+>> sdpsol_dark = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 0, 2, 5.12, 1e-6, false);
+>> sdpsol_0p1sun = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 0.1, 2, 5.12, 1e-6, false);
+>> sdpsol_1sun = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 1, 2, 5.12, 1e-6, false);
 ```
 
 Generate and save to file the graphics for the SDP simulations:
