@@ -69,6 +69,12 @@ Run the Step-Dwell-Probe (SDP) simulation:
 >> sdpsol_1sun = SDP_script(soleqi, logspace(-8,3,56), 0.6, 1, 1, 2, 5.12, 1e-6, false);
 ```
 
+Plot with default line style:
+
+```
+>> anasdp(sdpsol_1sun)
+```
+
 Generate and save to file the graphics for the SDP simulations:
 
 ```
@@ -86,10 +92,43 @@ Export the data points to a text file for plotting using other software:
 
 ***Impedance Spectroscopy***
 
-Simulate the electrochemical impedance spectroscopy (EIS) with oscillating voltage on a cell containing various (at different illuminations) open circuit structures:
+
+Simulate the electrochemical impedance spectroscopy (EIS) with oscillating voltage on a single solution at short circuit:
+
+```
+>> is_ea_sc_1mHz_20mV = doIS_EA(soleqi, 2e-2, 1e-3, 20, 40, 0.5, 1e-4)
+```
+
+or at open circuit:
+
+```
+>> is_ea_oc_1mHz_20mV = doIS_EA(structs_OC{1,1}, 2e-2, 1e-3, 20, 40, 0.5, 1e-4)
+```
+
+Plot the EIS data for the single simulation:
+
+```
+>> IS_ana_plot(is_ea_sc_1mHz_20mV, true, true)
+```
+
+Export the single simulation data to a text file for plotting with other software:
+
+```
+>> IS_EA_struct_exporter('is_ea_sc_1mHz_20mV', is_ea_sc_1mHz_20mV)
+```
+
+Simulate the electrochemical impedance spectroscopy with oscillating voltage on a cell containing various (at different illuminations) open circuit structures and scanning a range of frequencies:
 
 ```
 >> IS_oc_20mV = IS_script(structs_OC, 1e9, 1e-3, 61, 2e-2, false, true, false);
+```
+
+Plot the results with default line style:
+
+```
+>> IS_script_plot_impedance(IS_oc_20mV)
+>> IS_script_plot_nyquist(IS_oc_20mV)
+>> IS_script_plot_phase(IS_oc_20mV)
 ```
 
 Unpack the results structure in smaller structures so that it's easy to plot with `IS_list_plot`:
@@ -114,10 +153,35 @@ Export the data points to a text file for plotting using other software:
 
 ***ElectroAbsorbance***
 
-Simulate the ElectroAbsorbance (EA, also known as Stark spectroscopy) with oscillating voltage on a cell containing various (at different illuminations) short circuit structures:
+Simulate the ElectroAbsorbance (EA, also known as Stark spectroscopy) with oscillating voltage on a single solution:
+
+```
+>> is_ea_100mHz_800mV = doIS_EA(soleqi, 0.8, 0.1, 20, 40, 0.5, 1e-4)
+```
+
+Plot the EA data for the single simulation:
+
+```
+>> EA_ana_plot(is_ea_100mHz_800mV, true, true, true, missing)
+```
+
+Export the single simulation data to a text file for plotting with other software:
+
+```
+>> IS_EA_struct_exporter('is_ea_100mHz_800mV', is_ea_100mHz_800mV)
+```
+
+Simulate the ElectroAbsorbance (EA, also known as Stark spectroscopy) with oscillating voltage on a cell containing various (at different illuminations) short circuit structures and scanning a range of frequencies:
 
 ```
 >> EA_sc_800mV = EA_script(structs_SC, 1e7, 1e-1, 17, 0.8, false, false);
+```
+
+Plot the results with default line style:
+
+```
+>> EA_script_plot_Efield(EA_sc_800mV)
+>> EA_script_plot_phase(EA_sc_800mV)
 ```
 
 Unpack the results structure in smaller structures so that it's easy to plot with `EA_list_plot`:
@@ -139,6 +203,8 @@ Export the data points to a text file for plotting using other software:
 ```
 >> EA_script_exporter(Path, EA_sc_800mV)
 ```
+
+***Saving the results***
 
 To save the workspace to a file:
 
