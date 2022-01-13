@@ -142,7 +142,7 @@ Plot the capacitance using a custom line style for each illumination condition u
 ```
 >> IS_script_plot('capacitance', Path,...
     IS_oc_20mV_dark, 'dark', {':k','LineWidth',3},...
-    IS_oc_20mV_1sun, '1 sun', {':r','LineWidth',3})
+    IS_oc_20mV_sun1, '1 sun', {':r','LineWidth',3})
 ```
 
 Export the data points to a text file for plotting using other software:
@@ -195,7 +195,7 @@ Plot the capacitance using a custom line style for each illumination condition u
 ```
 >> EA_list_plot('2h', Path,...
     EA_sc_800mV_dark, 'dark',{':k','LineWidth',3},...
-    EA_sc_800mV_1sun, '1 sun',{':r','LineWidth',3})
+    EA_sc_800mV_sun1, '1 sun',{':r','LineWidth',3})
 ```
 
 Export the data points to a text file for plotting using other software:
