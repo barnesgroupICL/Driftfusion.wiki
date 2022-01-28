@@ -87,7 +87,7 @@ Generate and save to file the graphics for the SDP simulations:
 Export the data points to a text file for plotting using other software:
 
 ```
->> SDP_script_exporter(Path, sdpsol_dark, sdpsol_0p1sun, sdpsol_1sun)
+>> SDP_script_exporter(1e-7, Path, sdpsol_dark, sdpsol_0p1sun, sdpsol_1sun)
 ```
 
 ***Impedance Spectroscopy***
